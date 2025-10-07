@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El que no come NO PASA - Menú</title>
+  <!-- Vinculación del CSS principal -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <!-- Logo del sitio -->
+        <img src="logo.png" alt="Logo El que no come no pasa" style="width:100px; display:block; margin-bottom:10px;">
+        <div>
+          <!-- Nombre del negocio -->
+          <div style="font-weight:800">El que no come no pasa</div>
+          <!-- Descripción corta -->
+          <div style="font-size:.85rem;margin-top:2px">Comida rápida.</div>
+        </div>
+      </div>
+
+      <!-- Menú de navegación -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <!-- Título de la sección -->
+      <h2>Menú</h2>
+      <!-- Descripción breve de la sección -->
+      <p class="muted">Nuestros productos más pedidos:</p>
+
+      <!-- GRID DE PRODUCTOS -->
+      <div class="menu-grid">
+
+        <!-- CADA PRODUCTO ES UN ARTICLE CON CLASE "CARD" -->
+        <article class="card">
+          <img src="hamburguesaclasica.jpg" alt="Hamburguesa clásica" />
+          <div>
+            <h4>Hamburguesa Clásica</h4>
+            <div class="muted">Carne 100% vacuno, lechuga, tomate, queso</div>
+          </div>
+          <div class="price">$4.500</div>
+        </article>
+
+        <article class="card">
+          <img src="papasfritas.jpg" alt="Papas fritas" />
+          <div>
+            <h4>Papas Fritas</h4>
+            <div class="muted">Porción mediana, sal al gusto</div>
+          </div>
+          <div class="price">$1.500</div>
+        </article>
+
+        <article class="card">
+          <img src="pollocrispy.jpg" alt="Pollo crispy" />
+          <div>
+            <h4>Pollo Crispy</h4>
+            <div class="muted">Bocado crujiente con salsa BBQ</div>
+          </div>
+          <div class="price">$5.200</div>
+        </article>
+
+        <article class="card">
+          <img src="comple.jpg" alt="completos" />
+          <div>
+            <h4>Completos</h4>
+            <div class="muted">Italiano, completo y luco</div>
+          </div>
+          <div class="price">$2.000</div>
+        </article>
+
+        <article class="card">
+          <img src="bebidas.jpg" alt="Bebida gaseosa" />
+          <div>
+            <h4>Bebida 500ml</h4>
+            <div class="muted">Coca Cola, Sprite u opción sin azúcar</div>
+          </div>
+          <div class="price">$1.200</div>
+        </article>
+
+        <article class="card">
+          <img src="postre.jpg" alt="Postre" />
+          <div>
+            <h4>Postre Delicia</h4>
+            <div class="muted">Brownie casero con helado</div>
+          </div>
+          <div class="price">$2.500</div>
+        </article>
+
+        <article class="card">
+          <img src="pizza.jpg" alt="Pizza" />
+          <div>
+            <h4>Pizza individual</h4>
+            <div class="muted">Napolitana, Española y vegana.</div>
+          </div>
+          <div class="price">$3.800</div>
+        </article>
+
+        <article class="card">
+          <img src="churrasco.jpg" alt="churrasco" />
+          <div>
+            <h4>Churrasco</h4>
+            <div class="muted">Italiano, luco, chacarero.</div>
+          </div>
+          <div class="price">$3.500</div>
+        </article>
+
+        <article class="card">
+          <img src="fajitas.jpg" alt="fajitas" />
+          <div>
+            <h4>Fajitas</h4>
+            <div class="muted">Fajita de pollo, camarón, bistec</div>
+          </div>
+          <div class="price">$4.000</div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <!-- Nombre del negocio -->
+        <strong>El que no come no pasa</strong>
+        <!-- Dirección y horario -->
+        <div class="muted">Av. Santa Rosa 123 • Horario: 11:00 - 23:00</div>
+      </div>
+      <div style="text-align:right">
+        <!-- Año dinámico -->
+        <div>© <span id="year"></span> Este sitio pertenece a "El que no come no pasa"</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vinculación del JS principal -->
+  <script src="app.js"></script>
+</body>
+</html>
+

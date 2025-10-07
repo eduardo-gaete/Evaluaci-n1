@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El que no come NO PASA - Inicio</title>
+  <!-- Vinculación del CSS principal -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <!-- Logo del sitio -->
+        <img src="logo.png" alt="Logo El que no come no pasa" style="width:100px; display:block; margin-bottom:10px;">
+        <div>
+          <!-- Nombre del negocio -->
+          <div style="font-weight:800">El que no come no pasa</div>
+          <!-- Descripción corta -->
+          <div style="font-size:.85rem;margin-top:2px">Comida rápida.</div>
+        </div>
+      </div>
+
+      <!-- Menú de navegación -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="menu.html">Menú</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro">
+        <!-- Título principal -->
+        <h1>El que no come NO PASA</h1>
+        <!-- Descripción del negocio -->
+        <p>Bienvenido a nuestro local de comida rápida. Productos frescos, porciones generosas, promociones diarias y rico para pegarse sus buenos bajones.</p>
+        <!-- Botón de llamada a la acción -->
+        <a class="cta" href="menu.html">Ver Menú</a>
+        <!-- Información de horario y dirección -->
+        <div class="muted" style="margin-top:1rem">Horario: Lun-Dom 11:00 - 23:00 • Dirección: Av. Santa Rosa 123</div>
+      </div>
+
+      <!-- Card destacada (promoción del día) -->
+      <aside class="hero-card">
+        <img src="promodia.jpg" alt="promocion" />
+        <div style="margin-top:.6rem;display:flex;gap:.5rem;align-items:center;justify-content:space-between">
+          <div>
+            <!-- Título de la promoción -->
+            <div style="font-weight:800">Promoción del día</div>
+            <!-- Descripción de la promoción -->
+            <div class="muted">Combo hamburguesa + papas desde</div>
+          </div>
+          <!-- Precio de la promoción -->
+          <div class="chip">$3.990</div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <!-- Nombre del negocio -->
+        <strong>El que no come no pasa</strong>
+        <!-- Dirección y horario -->
+        <div class="muted">Av. Santa Rosa 123 • Horario: 11:00 - 23:00</div>
+      </div>
+      <div style="text-align:right">
+        <!-- Año dinámico (se actualiza con JS) -->
+        <div>© <span id="year"></span> Este sitio pertenece a "El que no come no pasa"</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Vinculación del JS principal -->
+  <script src="app.js"></script>
+</body>
+</html>
+

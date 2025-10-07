@@ -1,0 +1,182 @@
+/* VARIABLES GLOBALES */
+:root{
+  --amarillo: #ffdf4a; /* color principal amarillo */
+  --negro: #0b0b0b;    /* color negro */
+  --max-width: 1100px;  /* ancho máximo para contenedores */
+  --radius: 12px;       /* radio de borde para cajas/redondeado */
+  --shadow: 0 6px 18px rgba(11,11,11,0.12); /* sombra para cajas */
+  font-family: Inter, Arial, sans-serif; /* fuente principal */
+}
+
+/* ESTILOS GENERALES DEL BODY */
+body { 
+  margin:0;                 /* quitar margen por defecto del navegador */
+  background: var(--amarillo);  /* fondo amarillo */
+  color: var(--negro);           /* texto negro */
+}
+
+/* CONTENEDORES */
+.container { 
+  max-width: var(--max-width); /* ancho máximo */
+  margin:0 auto;               /* centrar horizontalmente */
+  padding:1rem;                /* espacio interno */
+}
+
+/* ENCABEZADO */
+header { 
+  background: var(--negro); /* fondo negro */
+  color: white;             /* texto blanco */
+}
+
+.topbar { 
+  display:flex; 
+  justify-content:space-between; /* separar elementos a los extremos */
+  align-items:center;             /* centrar verticalmente */
+}
+
+/* LOGO */
+.logo { 
+  width:56px; 
+  height:56px; 
+  background: var(--negro);       /* fondo negro */
+  display:flex; 
+  align-items:center; 
+  justify-content:center;         /* centrar contenido */
+  border-radius:10px;             /* esquinas redondeadas */
+  font-weight:700;                /* texto en negrita */
+  color:white;                    /* texto/logo blanco */
+}
+
+/* NAVEGACIÓN */
+nav ul { 
+  display:flex;                  /* mostrar enlaces en línea */
+  list-style:none;               /* quitar viñetas */
+  gap:1rem;                      /* espacio entre enlaces */
+  margin:0; padding:0;           /* quitar margen/padding por defecto */
+}
+
+nav a { 
+  padding:.5rem .8rem;           /* espacio interno de los enlaces */
+  border-radius:8px;             /* esquinas redondeadas */
+}
+nav a:hover { 
+  background:rgba(255,255,255,0.1); /* efecto al pasar el mouse */
+}
+
+/* HERO / BLOQUE PRINCIPAL */
+.hero { 
+  display:grid; 
+  grid-template-columns:1fr 400px; /* dos columnas: contenido y foto o info */
+  gap:1rem; 
+  align-items:center; 
+  padding:2rem 0; /* espacio arriba y abajo */
+}
+
+.hero h1 { 
+  font-size:2rem; 
+  margin:0 0 .5rem; /* espacio debajo del título */
+}
+
+.cta { 
+  background: var(--negro);       /* fondo negro para botón */
+  padding:.6rem 1rem;             /* espacio interno */
+  border-radius:10px;             /* esquinas redondeadas */
+  font-weight:600;                /* texto semi-negrita */
+  margin-top: 20px;               /* separa el botón del contenido superior */
+  display: inline-block;          
+  text-decoration: none;          /* quitar subrayado */
+  color: white;                   /* texto blanco */
+}
+
+/* HERO CARD */
+.hero-card { 
+  background:#fff;                 /* fondo blanco */
+  padding:1rem; 
+  border-radius:var(--radius); 
+  box-shadow:var(--shadow);        /* sombra para dar profundidad */
+}hero-card { background:#fff; padding:1rem; border-radius:var(--radius); box-shadow:var(--shadow); }
+
+.hero-card img { 
+  width:100%; 
+  border-radius:8px; 
+}
+
+/* MENÚ / GRID DE PRODUCTOS */
+.menu-grid { 
+  display:grid; 
+  grid-template-columns:repeat(3,1fr); /* 3 columnas iguales */
+  gap:1rem; 
+}
+
+.card { 
+  background:#fff; 
+  padding:.8rem; 
+  border-radius:12px; 
+  box-shadow:var(--shadow); 
+  display:flex; 
+  gap:.8rem; 
+  align-items:center; 
+}
+
+.card img { 
+  width:96px; 
+  height:76px; 
+  object-fit:cover; /* la imagen se recorta si es necesario */
+  border-radius:8px; 
+}
+
+.price { 
+  margin-left:auto;      /* empuja el precio a la derecha */
+  font-weight:700; 
+  color:var(--negro); 
+}
+
+/* CONTACTO */
+.contact { 
+  background:#fff; 
+  padding:1rem; 
+  border-radius:var(--radius); 
+  box-shadow:var(--shadow); 
+}
+
+input, textarea { 
+  width:100%; 
+  padding:.6rem; 
+  border:1px solid #ddd; 
+  border-radius:8px; 
+  margin-bottom:.6rem; 
+}
+
+.btn { 
+  background:var(--negro); 
+  color:#fff; 
+  border:none; 
+  padding:.6rem 1rem; 
+  border-radius:10px; 
+  cursor:pointer; 
+}
+
+/* FOOTER */
+footer { 
+  background:#0b0b0b;  /* fondo negro */
+  color:#fff;           /* texto blanco */
+  padding:1rem 0; 
+  margin-top:2rem; 
+}
+
+.footer-grid { 
+  display:flex; 
+  justify-content:space-between; 
+  flex-wrap:wrap; 
+  gap:1rem; 
+}
+
+/* MEDIA QUERIES / RESPONSIVE */
+@media (max-width:900px){
+  .hero { grid-template-columns:1fr; } /* una columna en tablet */
+  .menu-grid { grid-template-columns:repeat(2,1fr); } /* 2 columnas menú */
+}
+
+@media (max-width:600px){
+  .menu-grid { grid-template-columns:1fr; } /* 1 columna menú en móvil */
+}
